@@ -1,0 +1,14 @@
+{
+  "name": "moroccohistory",
+  "version": "1.0.0",
+  "description": "Un guide illustré pour découvrir l'histoire, les régions, les arts et les traditions du Maroc",
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": ["morocco", "history", "culture"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
