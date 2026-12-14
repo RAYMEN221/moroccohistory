@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="tradition">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#102f29">
+    <meta name="description" content="Explorez l’artisanat, le zellige, la poterie et les traditions musicales du Maroc.">
+    <title>Arts & traditions | Histoire & culture du Maroc</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="../index.html" aria-label="Histoire du Maroc, accueil">
+                <span class="brand-mark" aria-hidden="true">✦</span>
+                <span>Histoire <span class="brand-accent">du Maroc</span></span>
+            </a>
+            <nav aria-label="Navigation principale">
+                <ul>
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="history.html">Histoire</a></li>
+                    <li><a href="arts.html" aria-current="page">Arts & traditions</a></li>
+                    <li><a href="football.html">Football</a></li>
+                    <li><a href="regions.html">Régions</a></li>
+                    <li><a href="travel.html">Préparer son voyage</a></li>
+                </ul>
+            </nav>
+            <label class="theme-switcher">
+                <span>Palette</span>
+                <select class="theme-select" data-theme-select aria-label="Choisir les couleurs du site">
+                    <option value="tradition">Vert traditionnel</option>
+                    <option value="bleu">Bleu de Chefchaouen</option>
+                    <option value="terre">Terre cuite</option>
+                </select>
+            </label>
+        </div>
+    </header>
+
+    <main>
+        <section class="detail-section" aria-labelledby="art-title">
+            <div class="section-cover section-cover--art">
+                <p class="eyebrow">Dossier 02 · Des gestes qui se transmettent</p>
+                <h1 id="art-title">Arts & traditions du Maroc</h1>
+                <p>Des formes géométriques du zellige aux rythmes du Gnawa, un patrimoine toujours vivant.</p>
+            </div>
+            <nav class="subnav" aria-label="Dans le dossier arts et traditions">
+                <a href="#artisanat">Artisanat</a>
+                <a href="#musique">Musique</a>
+                <a href="#video-gnawa">À regarder</a>
+            </nav>
+
+            <div id="artisanat" class="content-panel">
+                <div class="panel-heading">
+                    <span class="panel-kicker">01 — Matières & motifs</span>
+                    <h2>Un artisanat aux mille détails</h2>
+                    <p>Chaque région a ses techniques et ses couleurs : voici quelques portes d’entrée.</p>
+                </div>
+                <div class="art-grid">
+                    <figure class="art-card art-card--zellige">
+                        <img src="../images/moroccan-zellige-fes.jpg" alt="Mosaïque de zellige aux motifs étoilés dans une fontaine de Fès" loading="lazy">
+                        <figcaption><span>Fès · céramique</span><h3>Le zellige</h3><p>Des pièces taillées et assemblées pour composer des motifs géométriques précis.</p></figcaption>
+                    </figure>
+                    <figure class="art-card">
+                        <img src="../images/moroccan-pottery.jpg" alt="Artisanat traditionnel de poterie marocaine" loading="lazy">
+                        <figcaption><span>Terre · feu · couleur</span><h3>Poterie & céramique</h3><p>La terre façonnée et décorée devient tajine, vaisselle ou objet d’ornement.</p></figcaption>
+                    </figure>
+                    <article class="art-note">
+                        <span class="note-symbol" aria-hidden="true">✳</span>
+                        <span>Autres savoir-faire</span>
+                        <h3>Bois, cuir & tissage</h3>
+                        <p>La sculpture sur bois, le travail du cuir, les tapis amazighs et la broderie racontent aussi les territoires et les usages.</p>
+                        <a href="https://ich.unesco.org/en/state/morocco-MA" target="_blank" rel="noopener noreferrer">Patrimoine immatériel · UNESCO ↗</a>
+                    </article>
+                </div>
+            </div>
+
+            <div id="musique" class="content-panel content-panel--soft">
+                <div class="music-feature">
+                    <div>
+                        <span class="panel-kicker">02 — Sons & célébrations</span>
+                        <h2>La musique, mémoire vivante</h2>
+                        <p>Le Gnawa associe musique, poésie et pratiques rituelles. D’autres traditions font entendre les instruments et les langues des différentes régions du Maroc.</p>
+                        <p>Écoutez, observez les instruments et les rythmes : une manière simple de découvrir cette diversité.</p>
+                    </div>
+                    <div class="music-mark" aria-hidden="true">♪</div>
+                </div>
+            </div>
+
+            <div id="video-gnawa" class="content-panel video-panel">
+                <div class="video-copy">
+                    <span class="panel-kicker">À regarder · Musique Gnawa</span>
+                    <h2>Un rythme à découvrir</h2>
+                    <p>Extrait de musiciens Gnawa en concert. Lancez la vidéo pour écouter les rythmes et observer les instruments.</p>
+                    <a href="https://commons.wikimedia.org/wiki/File:Gnawa_Marrakesh_London_-_Street_Performers_-_Moroccan_Music.webm" target="_blank" rel="noopener noreferrer">Source et détails de la vidéo ↗</a>
+                </div>
+                <video controls preload="none" poster="../images/moroccan-pottery.jpg" aria-label="Vidéo de musiciens Gnawa">
+                    <source src="https://upload.wikimedia.org/wikipedia/commons/3/35/Gnawa_Marrakesh_London_-_Street_Performers_-_Moroccan_Music.webm" type="video/webm">
+                    Votre navigateur ne prend pas en charge les vidéos WebM. <a href="https://commons.wikimedia.org/wiki/File:Gnawa_Marrakesh_London_-_Street_Performers_-_Moroccan_Music.webm">Voir la vidéo sur Wikimedia Commons</a>.
+                </video>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <span class="footer-ornament" aria-hidden="true">✦</span>
+        <p>Un guide pour découvrir et transmettre le patrimoine marocain.</p>
+        <details class="media-credits">
+            <summary>Crédits des images & vidéos</summary>
+            <ul>
+                <li>Zellige à Fès : Orlysi, <a href="https://commons.wikimedia.org/wiki/File:Moroccan_zellige_in_Fes.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY-SA 4.0.</li>
+                <li>Poterie marocaine : Houssain Tork, <a href="https://commons.wikimedia.org/wiki/File:Moroccan_pottery_traditions.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY-SA 4.0.</li>
+                <li>Musique Gnawa : Street Performers, <a href="https://commons.wikimedia.org/wiki/File:Gnawa_Marrakesh_London_-_Street_Performers_-_Moroccan_Music.webm" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY 3.0.</li>
+            </ul>
+        </details>
+        <small>&copy; 2026 Histoire & culture du Maroc</small>
+    </footer>
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+    <script src="../js/main.js" defer></script>
+</body>
+</html>

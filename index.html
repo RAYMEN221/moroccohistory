@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="tradition">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#102f29">
+    <meta name="description" content="Un guide illustré pour découvrir l’histoire, les régions, les arts et les traditions du Maroc.">
+    <title>Histoire & culture du Maroc</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="Histoire du Maroc, accueil">
+                <span class="brand-mark" aria-hidden="true">✦</span>
+                <span>Histoire <span class="brand-accent">du Maroc</span></span>
+            </a>
+            <nav aria-label="Navigation principale">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Accueil</a></li>
+                    <li><a href="pages/history.html">Histoire</a></li>
+                    <li><a href="pages/arts.html">Arts & traditions</a></li>
+                    <li><a href="pages/football.html">Football</a></li>
+                    <li><a href="pages/regions.html">Régions</a></li>
+                    <li><a href="pages/travel.html">Préparer son voyage</a></li>
+                </ul>
+            </nav>
+            <label class="theme-switcher">
+                <span>Palette</span>
+                <select class="theme-select" data-theme-select aria-label="Choisir les couleurs du site">
+                    <option value="tradition">Vert traditionnel</option>
+                    <option value="bleu">Bleu de Chefchaouen</option>
+                    <option value="terre">Terre cuite</option>
+                </select>
+            </label>
+        </div>
+    </header>
+
+    <main>
+        <section class="intro-section hero-carousel" aria-label="Images des régions du Maroc" aria-roledescription="carrousel">
+            <div class="hero-slides">
+                <figure class="hero-slide" role="group" aria-roledescription="diapositive" aria-label="1 sur 4 : Fès-Meknès" data-region="01 · Fès-Meknès" data-caption="Les motifs et le savoir-faire du zellige fassi">
+                    <img src="images/moroccan-zellige-fes.jpg" alt="Mosaïque traditionnelle de zellige dans une fontaine de Fès">
+                </figure>
+                <figure class="hero-slide" role="group" aria-roledescription="diapositive" aria-label="2 sur 4 : Rabat-Salé-Kénitra" data-region="02 · Rabat-Salé-Kénitra" data-caption="Rabat, une médina entre histoire et océan">
+                    <img src="images/rabat-medina.jpg" alt="Architecture traditionnelle dans la médina de Rabat">
+                </figure>
+                <figure class="hero-slide" role="group" aria-roledescription="diapositive" aria-label="3 sur 4 : Marrakech-Safi" data-region="03 · Marrakech-Safi" data-caption="Essaouira, la lumière de l’Atlantique">
+                    <img src="images/essaouira-medina.jpg" alt="Ruelles blanches de la médina d’Essaouira">
+                </figure>
+                <figure class="hero-slide" role="group" aria-roledescription="diapositive" aria-label="4 sur 4 : Marrakech-Safi" data-region="04 · Marrakech-Safi" data-caption="Safi, une tradition de poterie et de céramique">
+                    <img src="images/moroccan-pottery.jpg" alt="Poteries artisanales marocaines, un savoir-faire présent à Safi">
+                </figure>
+            </div>
+            <div class="intro-content">
+                <p class="eyebrow" data-carousel-region aria-live="polite">01 · Fès-Meknès</p>
+                <h1>Le Maroc, une histoire à parcourir</h1>
+                <span class="title-ornament" aria-hidden="true">◆</span>
+                <p class="intro-copy" data-carousel-caption>Les motifs et le savoir-faire du zellige fassi</p>
+                <a class="intro-link" href="pages/regions.html">Explorer les régions <span aria-hidden="true">↗</span></a>
+            </div>
+            <span class="hero-stamp" aria-hidden="true">المغرب<br><small>Al-Maghrib</small></span>
+            <div class="hero-carousel-controls" aria-label="Commandes du carrousel">
+                <span class="carousel-count" data-carousel-count aria-live="off">01 / 04</span>
+                <button class="carousel-arrow" type="button" data-carousel-previous aria-label="Image précédente">←</button>
+                <button class="carousel-arrow" type="button" data-carousel-next aria-label="Image suivante">→</button>
+                <div class="carousel-indicators" aria-label="Choisir une image">
+                    <button type="button" data-carousel-indicator="0" aria-label="Afficher Fès-Meknès" aria-pressed="true"></button>
+                    <button type="button" data-carousel-indicator="1" aria-label="Afficher Rabat-Salé-Kénitra" aria-pressed="false"></button>
+                    <button type="button" data-carousel-indicator="2" aria-label="Afficher Essaouira" aria-pressed="false"></button>
+                    <button type="button" data-carousel-indicator="3" aria-label="Afficher Safi" aria-pressed="false"></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="journey-section" aria-labelledby="journey-title">
+            <div class="section-intro">
+                <p class="eyebrow eyebrow-dark">Quatre portes d’entrée</p>
+                <h2 id="journey-title">Choisissez votre parcours</h2>
+                <p>Chaque sujet possède sa propre page. Choisissez un thème pour découvrir les informations à votre rythme.</p>
+            </div>
+            <div class="chapter-grid">
+                <article class="chapter-card chapter-card--history">
+                    <span class="card-number">01 / REPÈRES</span>
+                    <h3>Histoire</h3>
+                    <p>Dynasties, dates clés et grandes étapes, racontées simplement.</p>
+                    <a class="card-link" href="pages/history.html">Voir la chronologie <span aria-hidden="true">↗</span></a>
+                </article>
+                <article class="chapter-card chapter-card--art">
+                    <span class="card-number">02 / SAVOIR-FAIRE</span>
+                    <h3>Arts & traditions</h3>
+                    <p>Zellige, artisanat, musique et gestes transmis de génération en génération.</p>
+                    <a class="card-link" href="pages/arts.html">Explorer les arts <span aria-hidden="true">↗</span></a>
+                </article>
+                <article class="chapter-card chapter-card--football">
+                    <span class="card-number">03 / MÉMOIRE DU JEU</span>
+                    <h3>Football marocain</h3>
+                    <p>Une visite en plusieurs salles, des Lions de l’Atlas aux grandes émotions populaires.</p>
+                    <a class="card-link" href="pages/football.html">Entrer au musée <span aria-hidden="true">↗</span></a>
+                </article>
+                <article class="chapter-card chapter-card--travel">
+                    <span class="card-number">04 / CARNET DE VOYAGE</span>
+                    <h3>Informations pratiques</h3>
+                    <p>Conseils, idées d’itinéraires et repères pour préparer votre visite.</p>
+                    <a class="card-link" href="pages/travel.html">Préparer son séjour <span aria-hidden="true">↗</span></a>
+                </article>
+                <article class="chapter-card chapter-card--regions">
+                    <span class="card-number">05 / TERRITOIRES</span>
+                    <h3>Villes du Maroc</h3>
+                    <p>Explorez les villes sur la carte et découvrez leurs traditions et spécialités.</p>
+                    <a class="card-link" href="pages/regions.html">Voir la carte <span aria-hidden="true">↗</span></a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <span class="footer-ornament" aria-hidden="true">✦</span>
+        <p>Un guide pour découvrir et transmettre le patrimoine marocain.</p>
+        <details class="media-credits">
+            <summary>Crédits des images & vidéos</summary>
+            <ul>
+                <li>Zellige à Fès : Orlysi, <a href="https://commons.wikimedia.org/wiki/File:Moroccan_zellige_in_Fes.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY-SA 4.0.</li>
+                <li>Médina de Rabat : Adam Jones, <a href="https://commons.wikimedia.org/wiki/File:Architecture_in_Medina_(Old_City)_-_Rabat_-_Morocco.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY-SA 3.0.</li>
+                <li>Poterie marocaine : Houssain Tork, <a href="https://commons.wikimedia.org/wiki/File:Moroccan_pottery_traditions.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY-SA 4.0.</li>
+                <li>Médina d’Essaouira : Anderson Sady, <a href="https://commons.wikimedia.org/wiki/File:Architecture_in_the_old_medina_of_the_city_of_Essaouira,_Morocco.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY-SA 3.0.</li>
+                <li>Musique Gnawa : Street Performers, <a href="https://commons.wikimedia.org/wiki/File:Gnawa_Marrakesh_London_-_Street_Performers_-_Moroccan_Music.webm" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY 3.0.</li>
+                <li><i>Au Maroc</i> (1926) : Camille Sauvageot, <a href="https://commons.wikimedia.org/wiki/File:Au_Maroc_-_AI47540.webm" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY-SA 4.0.</li>
+            </ul>
+        </details>
+        <small>&copy; 2026 Histoire & culture du Maroc</small>
+    </footer>
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+    <script src="js/main.js" defer></script>
+</body>
+</html>

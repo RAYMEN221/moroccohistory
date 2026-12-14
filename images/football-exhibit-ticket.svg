@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-labelledby="title description">
+  <title id="title">Billet de match, illustration du musée</title>
+  <desc id="description">Un billet ancien stylisé exposé sur un fond vert profond.</desc>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1">
+      <stop stop-color="#28594b"/>
+      <stop offset="1" stop-color="#102f29"/>
+    </linearGradient>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#fff5d8"/>
+      <stop offset="1" stop-color="#d9c69a"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#071a16" flood-opacity=".5"/>
+    </filter>
+  </defs>
+  <rect width="600" height="420" fill="url(#wall)"/>
+  <path d="M25 25h550v370H25z" fill="none" stroke="#c5a15b" stroke-opacity=".45"/>
+  <path d="M48 48h504v324H48z" fill="none" stroke="#c5a15b" stroke-opacity=".2"/>
+  <g transform="rotate(-5 300 210)" filter="url(#shadow)">
+    <path d="M135 100h330v220H135z" fill="url(#paper)" stroke="#ae8847" stroke-width="3"/>
+    <path d="M135 125h330M135 284h330" stroke="#9c7842" stroke-dasharray="7 7" stroke-opacity=".7"/>
+    <path d="M165 149h121v103H165z" fill="#17473d"/>
+    <circle cx="225" cy="199" r="32" fill="none" stroke="#d7bb78" stroke-width="3"/>
+    <path d="m225 177 15 11-6 18h-18l-6-18z" fill="#d7bb78"/>
+    <path d="M313 158h119M313 180h93M313 202h108M313 224h72" stroke="#4e5948" stroke-width="5" stroke-linecap="round"/>
+    <text x="300" y="276" fill="#793d2b" font-family="Georgia,serif" font-size="21" font-weight="bold" text-anchor="middle">MATCH DAY · 1955</text>
+    <text x="300" y="305" fill="#5c5547" font-family="Arial,sans-serif" font-size="10" letter-spacing="3" text-anchor="middle">COLLECTION ILLUSTRÉE</text>
+  </g>
+  <circle cx="55" cy="65" r="4" fill="#e1c47e"/>
+  <circle cx="545" cy="355" r="4" fill="#e1c47e"/>
+</svg>

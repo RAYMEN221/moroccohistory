@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="tradition">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#102f29">
+    <meta name="description" content="Consultez la carte illustrée des régions du Maroc.">
+    <title>Régions du Maroc | Histoire & culture du Maroc</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="../index.html" aria-label="Histoire du Maroc, accueil">
+                <span class="brand-mark" aria-hidden="true">✦</span>
+                <span>Histoire <span class="brand-accent">du Maroc</span></span>
+            </a>
+            <nav aria-label="Navigation principale">
+                <ul>
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="history.html">Histoire</a></li>
+                    <li><a href="arts.html">Arts & traditions</a></li>
+                    <li><a href="football.html">Football</a></li>
+                    <li><a href="regions.html" aria-current="page">Régions</a></li>
+                    <li><a href="travel.html">Préparer son voyage</a></li>
+                </ul>
+            </nav>
+            <label class="theme-switcher">
+                <span>Palette</span>
+                <select class="theme-select" data-theme-select aria-label="Choisir les couleurs du site">
+                    <option value="tradition">Vert traditionnel</option>
+                    <option value="bleu">Bleu de Chefchaouen</option>
+                    <option value="terre">Terre cuite</option>
+                </select>
+            </label>
+        </div>
+    </header>
+
+    <main>
+        <section class="detail-section" aria-labelledby="regions-title">
+            <div class="section-cover section-cover--regions">
+                <p class="eyebrow">Dossier 04 · Carte interactive</p>
+                <h1 id="regions-title">Explorez les villes du Maroc</h1>
+                <p>Choisissez un point sur la carte pour découvrir la ville, ses traditions et ses spécialités.</p>
+            </div>
+            <section class="content-panel regions-panel" aria-label="Carte interactive des villes marocaines">
+                <div class="regions-map-layout">
+                    <figure class="regions-map-figure">
+                        <div class="map-heading">
+                            <div>
+                                <span class="map-heading-kicker">Atlas des destinations</span>
+                                <h2>Villes du Maroc</h2>
+                            </div>
+                            <span class="map-city-count"><span aria-hidden="true">●</span> 31 villes · 12 régions</span>
+                        </div>
+                        <svg class="morocco-map" viewBox="0 0 700 650" role="group" aria-labelledby="map-title map-description">
+                            <title id="map-title">Carte interactive du Maroc et de ses principales villes</title>
+                            <desc id="map-description">Les 31 villes sont nommées sur la carte. Sélectionnez un nom ou un point pour afficher la présentation, les traditions et les spécialités de la ville.</desc>
+                            <defs>
+                                <pattern id="map-pattern" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                                    <line x1="0" y1="0" x2="0" y2="18" stroke="currentColor" stroke-width="1" opacity=".22"></line>
+                                </pattern>
+                            </defs>
+                            <rect class="map-ocean" x="0" y="0" width="700" height="650" rx="14"></rect>
+                            <text class="map-sea-label" x="82" y="350">OCÉAN ATLANTIQUE</text>
+                            <text class="map-sea-label map-sea-label--east" x="575" y="240">ALGÉRIE</text>
+                            <text class="map-sea-label" x="255" y="627">MAURITANIE</text>
+                            <path class="map-country"></path>
+                            <path class="map-country-pattern"></path>
+                            <path class="map-outline"></path>
+                            <g class="map-markers" aria-label="Points des villes"></g>
+                        </svg>
+                        <figcaption class="regions-caption">Carte schématique. Sélectionnez un point pour consulter la ville, ou parcourez les cartes des villes plus bas.</figcaption>
+                    </figure>
+                    <section class="selected-city" aria-labelledby="selected-city-title" aria-live="polite">
+                        <p class="eyebrow eyebrow-dark">Votre découverte</p>
+                        <h2 id="selected-city-title">Choisissez une ville</h2>
+                        <p class="selected-city-prompt">Appuyez sur un point de la carte pour afficher les informations sur la ville, ses traditions et sa cuisine.</p>
+                        <figure class="selected-city-photo" hidden>
+                            <img class="selected-city-image" src="" alt="" loading="lazy">
+                            <figcaption class="selected-city-photo-caption"></figcaption>
+                        </figure>
+                        <figure class="selected-city-food" hidden>
+                            <img class="selected-city-food-image" src="" alt="" loading="lazy">
+                            <figcaption>
+                                <span class="food-caption-label">À TABLE</span>
+                                <span class="selected-city-food-caption"></span>
+                                <a class="selected-city-food-credit" href="#" target="_blank" rel="noopener noreferrer">Crédit photo</a>
+                            </figcaption>
+                        </figure>
+                        <div class="selected-city-content"></div>
+                        <p class="map-hint">Astuce : utilisez aussi les touches Tab et Entrée pour explorer la carte au clavier.</p>
+                    </section>
+                </div>
+                <div class="map-city-picker">
+                    <label class="city-search-label" for="city-search">Chercher ou choisir une ville</label>
+                    <input class="city-search" id="city-search" type="search" placeholder="Ex. Fès, Agadir, Dakhla…" autocomplete="off">
+                    <div class="map-city-index" aria-label="Liste des villes disponibles"></div>
+                </div>
+            </section>
+
+            <section class="destination-gallery" aria-labelledby="gallery-title">
+                <div class="gallery-heading">
+                    <div>
+                        <p class="eyebrow eyebrow-dark">Quelques incontournables</p>
+                        <h2 id="gallery-title">Un premier regard sur le Maroc</h2>
+                    </div>
+                    <p>Choisissez une photo pour afficher cette ville sur la carte.</p>
+                </div>
+                <div class="destination-grid">
+                    <button class="destination-card" type="button" data-city="Fès" aria-pressed="false">
+                        <img src="../images/moroccan-zellige-fes.jpg" alt="Mosaïque traditionnelle de zellige à Fès" loading="lazy">
+                        <span class="destination-card-overlay"><span>Art & médina</span><strong>Fès</strong><span>Explorer la ville ↗</span></span>
+                    </button>
+                    <button class="destination-card" type="button" data-city="Rabat" aria-pressed="false">
+                        <img src="../images/rabat-medina.jpg" alt="Architecture de la médina de Rabat" loading="lazy">
+                        <span class="destination-card-overlay"><span>Capitale · Patrimoine</span><strong>Rabat</strong><span>Explorer la ville ↗</span></span>
+                    </button>
+                    <button class="destination-card" type="button" data-city="Essaouira" aria-pressed="false">
+                        <img src="../images/essaouira-medina.jpg" alt="Ruelles de la médina d’Essaouira" loading="lazy">
+                        <span class="destination-card-overlay"><span>Atlantique · Gnawa</span><strong>Essaouira</strong><span>Explorer la ville ↗</span></span>
+                    </button>
+                    <button class="destination-card" type="button" data-city="Safi" aria-pressed="false">
+                        <img src="../images/moroccan-pottery.jpg" alt="Poteries artisanales marocaines, un savoir-faire présent à Safi" loading="lazy">
+                        <span class="destination-card-overlay"><span>Atlantique · Céramique</span><strong>Safi</strong><span>Explorer la ville ↗</span></span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="regions-film content-panel video-panel" aria-labelledby="regions-film-title">
+                <div class="video-copy">
+                    <span class="panel-kicker">Archives · Un voyage dans le temps</span>
+                    <h2 id="regions-film-title">Le Maroc en images d’archives</h2>
+                    <p>Découvrez des images tournées notamment à Marrakech, Essaouira et Safi en 1926, conservées dans les collections Albert-Kahn.</p>
+                    <a href="https://commons.wikimedia.org/wiki/File:Au_Maroc_-_AI47540.webm" target="_blank" rel="noopener noreferrer">Source et détails du film ↗</a>
+                </div>
+                <video controls preload="none" poster="../images/essaouira-medina.jpg" aria-label="Film d’archives tourné au Maroc en 1926">
+                    <source src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Au_Maroc_-_AI47540.webm" type="video/webm">
+                    Votre navigateur ne prend pas en charge les vidéos WebM. <a href="https://commons.wikimedia.org/wiki/File:Au_Maroc_-_AI47540.webm">Voir le film sur Wikimedia Commons</a>.
+                </video>
+            </section>
+
+            <section class="regions-guide" aria-labelledby="regions-guide-title">
+                <div class="section-intro">
+                    <p class="eyebrow eyebrow-dark">Carnet des territoires</p>
+                    <h2 id="regions-guide-title">Villes, traditions & saveurs</h2>
+                    <p>Choisissez une région, puis ouvrez une carte pour découvrir les repères, les traditions et les spécialités associées à chacune de ses principales villes. Les plats et les coutumes varient d’une famille à l’autre et d’une saison à l’autre.</p>
+                </div>
+
+                <nav class="subnav regions-index" aria-label="Accès rapide aux douze régions">
+                    <a href="#region-1">1 · Tanger-Tétouan-Al Hoceïma</a>
+                    <a href="#region-2">2 · L’Oriental</a>
+                    <a href="#region-3">3 · Fès-Meknès</a>
+                    <a href="#region-4">4 · Rabat-Salé-Kénitra</a>
+                    <a href="#region-5">5 · Béni Mellal-Khénifra</a>
+                    <a href="#region-6">6 · Casablanca-Settat</a>
+                    <a href="#region-7">7 · Marrakech-Safi</a>
+                    <a href="#region-8">8 · Drâa-Tafilalet</a>
+                    <a href="#region-9">9 · Souss-Massa</a>
+                    <a href="#region-10">10 · Guelmim-Oued Noun</a>
+                    <a href="#region-11">11 · Laâyoune-Sakia El Hamra</a>
+                    <a href="#region-12">12 · Dakhla-Oued Ed-Dahab</a>
+                </nav>
+
+                <div class="region-directory">
+                    <section class="region-group" id="region-1" aria-labelledby="region-title-1">
+                        <div class="region-heading"><span>Région 01</span><h2 id="region-title-1">Tanger-Tétouan-Al Hoceïma</h2></div>
+                        <div class="city-grid">
+                            <details class="city-card"><summary><span class="city-region">Détroit · Méditerranée</span><span class="city-name">Tanger</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Ville-port au carrefour de la Méditerranée et de l’Atlantique, Tanger mêle médina historique, Grand Socco et héritage cosmopolite.</p><p><strong>Traditions.</strong> La musique arabo-andalouse, les cafés historiques et les marchés de la médina témoignent des échanges entre les cultures du détroit.</p><p><strong>À goûter.</strong> Poissons et fruits de mer, sardines grillées et bissara (soupe de fèves) comptent parmi les saveurs populaires du nord.</p></div></details>
+                            <details class="city-card"><summary><span class="city-region">Patrimoine · Artisanat</span><span class="city-name">Tétouan</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> La médina de Tétouan, inscrite au patrimoine mondial de l’UNESCO, est remarquable par ses ruelles et son architecture hispano-mauresque.</p><p><strong>Traditions.</strong> Le travail du cuir, la broderie, la marqueterie et la musique arabo-andalouse font partie de l’identité culturelle de la ville.</p><p><strong>À goûter.</strong> Découvrez les pâtisseries de tradition andalouse, le pain local et les plats mijotés que l’on retrouve dans les cuisines du nord marocain.</p></div></details>
+                            <details class="city-card"><summary><span class="city-region">Montagnes du Rif</span><span class="city-name">Chefchaouen</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Chefchaouen est connue pour sa médina de montagne, ses ruelles colorées et les paysages du parc national de Talassemtane.</p><p><strong>Traditions.</strong> Le tissage, les vêtements de laine et les savoir-faire artisanaux du Rif sont visibles dans les ateliers et les souks.</p><p><strong>À goûter.</strong> Le fromage de chèvre de la région, le miel et les plats familiaux de montagne mettent à l’honneur les produits du Rif.</p></div></details>
+                        </div>
+                    </section>
+
+                    <section class="region-group" id="region-2" aria-labelledby="region-title-2">
+                        <div class="region-heading"><span>Région 02</span><h2 id="region-title-2">L’Oriental</h2></div>
+                        <div class="city-grid">
+                            <details class="city-card"><summary><span class="city-region">Ville-oasis · Frontière est</span><span class="city-name">Oujda</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Principale ville de l’est marocain, Oujda est un point de départ pour découvrir l’Oriental et sa médina historique.</p><p><strong>Traditions.</strong> La musique gharnatie, héritage arabo-andalou partagé dans l’est du Maroc, tient une place particulière dans la vie culturelle locale.</p><p><strong>À goûter.</strong> La karane, préparation chaude à base de farine de pois chiches servie avec du cumin, est une spécialité de rue appréciée à Oujda.</p></div></details>
+                            <details class="city-card"><summary><span class="city-region">Méditerranée · Rif oriental</span><span class="city-name">Nador</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Ville côtière proche de la lagune de Marchica, Nador permet de découvrir les paysages méditerranéens du Rif oriental.</p><p><strong>Traditions.</strong> Les langues et cultures amazighes du Rif sont vivantes dans la région, notamment la musique, la poésie orale et les marchés.</p><p><strong>À goûter.</strong> Les produits de la mer — poissons grillés et fruits de mer selon la saison — sont parmi les spécialités locales.</p></div></details>
+                        </div>
+                    </section>
+
+                    <section class="region-group" id="region-3" aria-labelledby="region-title-3">
+                        <div class="region-heading"><span>Région 03</span><h2 id="region-title-3">Fès-Meknès</h2></div>
+                        <div class="city-grid">
+                            <details class="city-card"><summary><span class="city-region">Médina · Savoir-faire</span><span class="city-name">Fès</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> La médina de Fès el-Bali est inscrite au patrimoine mondial de l’UNESCO ; la ville est réputée pour ses monuments et ses écoles historiques.</p><p><strong>Traditions.</strong> Zellige, cuir, dinanderie et musique arabo-andalouse illustrent la richesse des savoir-faire fassis.</p><p><strong>À goûter.</strong> La pastilla, la harira et les pâtisseries au miel et aux amandes figurent parmi les grands classiques de la table fassie.</p></div></details>
+                            <details class="city-card"><summary><span class="city-region">Ville impériale · Volubilis</span><span class="city-name">Meknès</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Ville impériale associée au sultan Moulay Ismaïl, Meknès est voisine du site archéologique romain de Volubilis.</p><p><strong>Traditions.</strong> L’artisanat de la médina, les fêtes locales et la culture agricole des environs rythment la vie de la région.</p><p><strong>À goûter.</strong> Olives, agrumes et huile d’olive des plaines voisines accompagnent les tajines et les recettes traditionnelles de Meknès.</p></div></details>
+                            <details class="city-card"><summary><span class="city-region">Carrefour des montagnes</span><span class="city-name">Taza</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Située entre le Rif et le Moyen Atlas, Taza est une ancienne ville de passage connue pour sa médina et les paysages du parc national de Tazekka.</p><p><strong>Traditions.</strong> Les marchés et métiers de la médina côtoient les traditions rurales et amazighes des montagnes environnantes.</p><p><strong>À goûter.</strong> Le miel, les olives et les plats de saison à base de produits des montagnes et des plaines voisines sont à découvrir.</p></div></details>
+                        </div>
+                    </section>
+
+                    <section class="region-group" id="region-4" aria-labelledby="region-title-4">
+                        <div class="region-heading"><span>Région 04</span><h2 id="region-title-4">Rabat-Salé-Kénitra</h2></div>
+                        <div class="city-grid">
+                            <details class="city-card"><summary><span class="city-region">Capitale · Patrimoine mondial</span><span class="city-name">Rabat</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Capitale du Maroc, Rabat rassemble la kasbah des Oudayas, la tour Hassan et des sites inscrits au patrimoine mondial de l’UNESCO.</p><p><strong>Traditions.</strong> Les jardins, la broderie, les festivals culturels et les métiers de la médina font partie de la vie de la capitale.</p><p><strong>À goûter.</strong> Les poissons de la côte, la harira et les cornes de gazelle font partie des saveurs marocaines faciles à retrouver dans la ville.</p></div></details>
+                            <details class="city-card"><summary><span class="city-region">Rive du Bouregreg</span><span class="city-name">Salé</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Sur l’autre rive du Bouregreg, Salé possède une médina historique, des remparts et une longue tradition maritime.</p><p><strong>Traditions.</strong> Les processions et célébrations du moussem de Sidi Abdellah Ben Hassoun comptent parmi les traditions locales connues.</p><p><strong>À goûter.</strong> Poissons de la côte, sardines et plats partagés lors des fêtes rappellent le lien de la ville avec l’Atlantique.</p></div></details>
+                            <details class="city-card"><summary><span class="city-region">Plaines du Gharb</span><span class="city-name">Kénitra</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Kénitra est une ville moderne proche de l’embouchure du Sebou et de la réserve naturelle de Sidi Boughaba.</p><p><strong>Traditions.</strong> Les marchés agricoles du Gharb et la proximité de la côte font se rencontrer traditions rurales et vie urbaine.</p><p><strong>À goûter.</strong> Les fruits, légumes et céréales cultivés dans la plaine du Gharb accompagnent les plats familiaux de la région.</p></div></details>
+                        </div>
+                    </section>
+
+                    <section class="region-group" id="region-5" aria-labelledby="region-title-5">
+                        <div class="region-heading"><span>Région 05</span><h2 id="region-title-5">Béni Mellal-Khénifra</h2></div>
+                        <div class="city-grid">
+                            <details class="city-card"><summary><span class="city-region">Pieds du Moyen Atlas</span><span class="city-name">Béni Mellal</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Dominée par le fort de Tassemit, Béni Mellal se trouve au cœur d’une région de sources, de vergers et de paysages du Moyen Atlas.</p><p><strong>Traditions.</strong> Les souks et les fêtes des environs mettent en valeur les cultures amazighes et agricoles de la région.</p><p><strong>À goûter.</strong> Oranges et autres fruits des vergers voisins, ainsi que l’huile d’olive et les plats de saison, sont des produits emblématiques du territoire.</p></div></details>
+                            <details class="city-card"><summary><span class="city-region">Moyen Atlas · Forêts</span><span class="city-name">Khénifra</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Khénifra est une porte d’entrée vers les forêts de cèdres et les montagnes du Moyen Atlas, traversées par la rivière Oum Er-Rbia.</p><p><strong>Traditions.</strong> La poésie chantée amazighe et l’ahwach, danse collective accompagnée de chants et de tambours, sont présents dans la culture régionale.</p><p><strong>À goûter.</strong> Le miel, les noix et les plats mijotés à base de produits locaux reflètent les paysages de montagne et de forêt.</p></div></details>
+                        </div>
+                    </section>
+
+                    <section class="region-group" id="region-6" aria-labelledby="region-title-6">
+                        <div class="region-heading"><span>Région 06</span><h2 id="region-title-6">Casablanca-Settat</h2></div>
+                        <div class="city-grid">
+                            <details class="city-card"><summary><span class="city-region">Métropole · Atlantique</span><span class="city-name">Casablanca</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Plus grande ville du pays, Casablanca marie architecture du XX<sup>e</sup> siècle, quartiers animés et front de mer autour de la mosquée Hassan II.</p><p><strong>Traditions.</strong> Son identité contemporaine se découvre dans les marchés, les cafés, l’art urbain et la scène musicale marocaine.</p><p><strong>À goûter.</strong> La pastilla aux amandes, la harira et les spécialités de poisson de la côte représentent différentes facettes de sa table.</p></div></details>
+                            <details class="city-card"><summary><span class="city-region">Côte · Cité portugaise</span><span class="city-name">El Jadida</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> La cité portugaise d’El Jadida et sa citerne historique sont inscrites au patrimoine mondial de l’UNESCO.</p><p><strong>Traditions.</strong> La pêche artisanale, les métiers du port et les rencontres estivales marquent la vie de cette ville du littoral atlantique.</p><p><strong>À goûter.</strong> Poissons grillés et fruits de mer sont servis selon les arrivages du port et les saisons.</p></div></details>
+                            <details class="city-card"><summary><span class="city-region">Chaouia · Intérieur</span><span class="city-name">Settat</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Au cœur des plaines de la Chaouia, Settat est entourée de paysages agricoles et de petits centres ruraux.</p><p><strong>Traditions.</strong> Les marchés hebdomadaires et les foires agricoles prolongent la culture équestre et rurale de l’intérieur de la région.</p><p><strong>À goûter.</strong> Pains traditionnels, céréales, olives et plats de viande mijotés sont à découvrir dans les marchés et tables de la région.</p></div></details>
+                        </div>
+                    </section>
+
+                    <section class="region-group" id="region-7" aria-labelledby="region-title-7">
+                        <div class="region-heading"><span>Région 07</span><h2 id="region-title-7">Marrakech-Safi</h2></div>
+                        <div class="city-grid">
+                            <details class="city-card"><summary><span class="city-region">Ville impériale · Haut Atlas</span><span class="city-name">Marrakech</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Sa médina, la place Jemaa el-Fna et ses jardins font de Marrakech l’une des grandes destinations patrimoniales du Maroc.</p><p><strong>Traditions.</strong> La place Jemaa el-Fna rassemble conteurs, musiciens, artistes et stands de cuisine dans une tradition orale vivante.</p><p><strong>À goûter.</strong> La tanjia marrakchie, cuite lentement, le méchoui et les pâtisseries aux amandes font partie des spécialités souvent associées à la ville.</p></div></details>
+                            <details class="city-card"><summary><span class="city-region">Atlantique · Céramique</span><span class="city-name">Safi</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Port de pêche atlantique, Safi est connue pour son château maritime et son quartier de potiers.</p><p><strong>Traditions.</strong> La poterie de Safi, reconnaissable à ses formes et décors, est façonnée et peinte dans des ateliers transmis de génération en génération.</p><p><strong>À goûter.</strong> Sardines, poissons grillés et tajines de la mer mettent à l’honneur les prises du port.</p></div></details>
+                            <details class="city-card"><summary><span class="city-region">Pays des arganiers</span><span class="city-name">Essaouira</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Essaouira est une ville fortifiée de l’Atlantique dont la médina est inscrite au patrimoine mondial de l’UNESCO.</p><p><strong>Traditions.</strong> Gnawa, festivals de musique, ateliers de menuiserie de thuya et traditions de pêche font partie du patrimoine local.</p><p><strong>À goûter.</strong> Poisson grillé du port, huîtres et huile d’argan produite dans la région sont des saveurs emblématiques.</p></div></details>
+                        </div>
+                    </section>
+
+                    <section class="region-group" id="region-8" aria-labelledby="region-title-8">
+                        <div class="region-heading"><span>Région 08</span><h2 id="region-title-8">Drâa-Tafilalet</h2></div>
+                        <div class="city-grid">
+                            <details class="city-card"><summary><span class="city-region">Tafilalet · Vallée du Ziz</span><span class="city-name">Errachidia</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Errachidia ouvre sur les oasis de la vallée du Ziz et les palmeraies du Tafilalet, aux portes du Sahara.</p><p><strong>Traditions.</strong> Les ksour, l’agriculture oasienne et la musique amazighe témoignent de savoir-faire adaptés aux paysages arides.</p><p><strong>À goûter.</strong> Les dattes Medjool du Tafilalet, les amandes et les plats d’agneau mijotés sont des produits et recettes emblématiques.</p></div></details>
+                            <details class="city-card"><summary><span class="city-region">Oasis · Architecture en terre</span><span class="city-name">Ouarzazate</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Surnommée la porte du désert, Ouarzazate est proche de la kasbah d’Aït-ben-Haddou, inscrite au patrimoine mondial de l’UNESCO.</p><p><strong>Traditions.</strong> L’architecture en terre, les kasbahs et les festivals des oasis racontent le patrimoine de la vallée du Drâa.</p><p><strong>À goûter.</strong> Dattes, pain cuit au four traditionnel et tajines aux légumes et aux produits des oasis sont typiques des tables locales.</p></div></details>
+                            <details class="city-card"><summary><span class="city-region">Vallée du Drâa</span><span class="city-name">Zagora</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Zagora est une ville-oasis sur la route de la vallée du Drâa, entourée de palmiers et d’anciens villages fortifiés.</p><p><strong>Traditions.</strong> La culture des palmeraies, les marchés et les fêtes de la vallée reflètent la vie des communautés oasiennes.</p><p><strong>À goûter.</strong> Dattes, pains plats et plats cuits lentement avec les légumes et les épices de la vallée.</p></div></details>
+                        </div>
+                    </section>
+
+                    <section class="region-group" id="region-9" aria-labelledby="region-title-9">
+                        <div class="region-heading"><span>Région 09</span><h2 id="region-title-9">Souss-Massa</h2></div>
+                        <div class="city-grid">
+                            <details class="city-card"><summary><span class="city-region">Atlantique · Pays amazigh</span><span class="city-name">Agadir</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Reconstruite après le séisme de 1960, Agadir est une ville balnéaire proche du parc national de Souss-Massa.</p><p><strong>Traditions.</strong> Le moussem de Tan-Tan, les danses ahwach et les cultures amazighes du Souss sont des traditions régionales importantes.</p><p><strong>À goûter.</strong> Amlou (pâte d’amandes, d’huile d’argan et de miel), huile d’argan, couscous et poissons frais sont parmi les saveurs du Souss.</p></div></details>
+                            <details class="city-card"><summary><span class="city-region">Remparts · Plaines du Souss</span><span class="city-name">Taroudant</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Entourée de remparts en terre, Taroudant est une ancienne ville commerciale au cœur d’une plaine fertile.</p><p><strong>Traditions.</strong> La vie de ses souks, l’orfèvrerie, le travail du cuir et les traditions amazighes des environs animent la médina.</p><p><strong>À goûter.</strong> Safran de Taliouine, huile d’argan et agrumes du Souss accompagnent tajines et plats de saison.</p></div></details>
+                            <details class="city-card"><summary><span class="city-region">Anti-Atlas · Safran</span><span class="city-name">Taliouine</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Entre l’Anti-Atlas et le Souss, Taliouine est connue pour sa culture du safran dans les vallées environnantes.</p><p><strong>Traditions.</strong> La récolte automnale et le séchage manuel des stigmates sont des savoir-faire essentiels de la filière locale.</p><p><strong>À goûter.</strong> Safran de Taliouine, miel et huile d’argan parfument les plats de la région.</p></div></details>
+                        </div>
+                    </section>
+
+                    <section class="region-group" id="region-10" aria-labelledby="region-title-10">
+                        <div class="region-heading"><span>Région 10</span><h2 id="region-title-10">Guelmim-Oued Noun</h2></div>
+                        <div class="city-grid">
+                            <details class="city-card"><summary><span class="city-region">Porte du Sahara</span><span class="city-name">Guelmim</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Connue comme la porte du Sahara, Guelmim se situe entre l’Anti-Atlas et les provinces du sud.</p><p><strong>Traditions.</strong> Le marché aux dromadaires, les caravanes historiques et les traditions musicales sahariennes sont associés à la région.</p><p><strong>À goûter.</strong> Les dattes, le couscous, le pain de sable et le thé saharien sont des repères de la cuisine du sud.</p></div></details>
+                            <details class="city-card"><summary><span class="city-region">Atlantique · Falaises</span><span class="city-name">Sidi Ifni</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Petite ville côtière connue pour son architecture Art déco et ses falaises sur l’Atlantique.</p><p><strong>Traditions.</strong> La pêche artisanale et les rencontres culturelles des communautés amazighes et sahariennes marquent le littoral.</p><p><strong>À goûter.</strong> Poissons et fruits de mer frais, grillés ou préparés en tajine, selon les arrivages.</p></div></details>
+                        </div>
+                    </section>
+
+                    <section class="region-group" id="region-11" aria-labelledby="region-title-11">
+                        <div class="region-heading"><span>Région 11</span><h2 id="region-title-11">Laâyoune-Sakia El Hamra</h2></div>
+                        <div class="city-grid">
+                            <details class="city-card"><summary><span class="city-region">Côte atlantique · Sahara</span><span class="city-name">Laâyoune</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Laâyoune est la principale ville de la région, au bord de l’oued Sakia El Hamra et non loin de l’Atlantique.</p><p><strong>Traditions.</strong> La poésie hassanie, les récits nomades et l’hospitalité autour du thé font partie du patrimoine culturel saharien.</p><p><strong>À goûter.</strong> Méchoui, couscous, dattes et thé à la menthe servis selon les usages sahariens.</p></div></details>
+                            <details class="city-card"><summary><span class="city-region">Sahara · Provinces du sud</span><span class="city-name">Es-Semara</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Es-Semara est située dans un vaste territoire saharien, au cœur de paysages arides et de voies de passage anciennes.</p><p><strong>Traditions.</strong> La culture nomade, les récits de voyage, la poésie hassanie et la cérémonie du thé occupent une place importante dans le patrimoine local.</p><p><strong>À goûter.</strong> Plats partagés de couscous ou de viande, dattes et thé, avec des recettes adaptées aux produits disponibles.</p></div></details>
+                        </div>
+                    </section>
+
+                    <section class="region-group" id="region-12" aria-labelledby="region-title-12">
+                        <div class="region-heading"><span>Région 12</span><h2 id="region-title-12">Dakhla-Oued Ed-Dahab</h2></div>
+                        <div class="city-grid">
+                            <details class="city-card"><summary><span class="city-region">Lagune · Atlantique</span><span class="city-name">Dakhla</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Dakhla est située sur une presqu’île entre l’Atlantique et une vaste lagune, appréciée pour ses paysages et ses oiseaux migrateurs.</p><p><strong>Traditions.</strong> La culture hassanie et l’hospitalité autour du thé se découvrent dans les rencontres, la poésie et les traditions musicales de la région.</p><p><strong>À goûter.</strong> Huîtres élevées dans la baie, poissons grillés et plats de fruits de mer sont des spécialités de Dakhla.</p></div></details>
+                            <details class="city-card"><summary><span class="city-region">Désert · Provinces du sud</span><span class="city-name">Aousserd</span><span class="city-prompt">Voir les repères, traditions et saveurs</span></summary><div class="city-details"><p><strong>Repères.</strong> Aousserd et ses environs représentent un territoire désertique de petites localités et de vastes paysages sahariens.</p><p><strong>Traditions.</strong> La culture nomade, le partage du thé et les savoir-faire liés aux déplacements dans le désert font partie de l’histoire locale.</p><p><strong>À goûter.</strong> Thé saharien, dattes et plats de couscous ou de viande partagés lors des rencontres.</p></div></details>
+                        </div>
+                    </section>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <span class="footer-ornament" aria-hidden="true">✦</span>
+        <p>Un guide pour découvrir et transmettre le patrimoine marocain.</p>
+        <details class="media-credits">
+            <summary>Crédits des images & vidéo</summary>
+            <ul>
+                <li>Zellige à Fès : Orlysi, <a href="https://commons.wikimedia.org/wiki/File:Moroccan_zellige_in_Fes.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY-SA 4.0.</li>
+                <li>Médina de Rabat : Adam Jones, <a href="https://commons.wikimedia.org/wiki/File:Architecture_in_Medina_(Old_City)_-_Rabat_-_Morocco.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY-SA 3.0.</li>
+                <li>Poterie marocaine : Houssain Tork, <a href="https://commons.wikimedia.org/wiki/File:Moroccan_pottery_traditions.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY-SA 4.0.</li>
+                <li>Médina d’Essaouira : Anderson Sady, <a href="https://commons.wikimedia.org/wiki/File:Architecture_in_the_old_medina_of_the_city_of_Essaouira,_Morocco.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY-SA 3.0.</li>
+                <li>Tajine de poulet aux citrons confits : Foodista, <a href="https://commons.wikimedia.org/wiki/File:Moroccan_food-Chicken_tagine_with_preserved_lemons_and_olives-01.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY 2.0.</li>
+                <li>Pastilla : Mounir Neddi, <a href="https://commons.wikimedia.org/wiki/File:Pastilla_from_Souk_Jmiaa_in_Casablanca_14.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY-SA 4.0.</li>
+                <li>Tanjia et couscous aux fruits : HaJunkiyada, <a href="https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Moroccan_Tanjia_and_Couscous_with_Fried_Fruit.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY-SA 4.0.</li>
+                <li>Thé à la menthe marocain : Sarkar Sayantan, <a href="https://commons.wikimedia.org/wiki/File:Moroccan_Mint_Tea_-_1.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY-SA 4.0.</li>
+                <li><i>Au Maroc</i> (1926) : Camille Sauvageot, <a href="https://commons.wikimedia.org/wiki/File:Au_Maroc_-_AI47540.webm" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY-SA 4.0.</li>
+            </ul>
+        </details>
+        <small>&copy; 2026 Histoire & culture du Maroc</small>
+    </footer>
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+    <script src="../js/regions-map.js"></script>
+    <script src="../js/main.js" defer></script>
+</body>
+</html>

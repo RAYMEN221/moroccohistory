@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-labelledby="title description">
+  <title id="title">Écharpe de supporters, illustration du musée</title>
+  <desc id="description">Une écharpe rouge et verte flottant devant les gradins d'un stade.</desc>
+  <defs>
+    <linearGradient id="stands" x2="0" y2="1">
+      <stop stop-color="#28594b"/>
+      <stop offset="1" stop-color="#102f29"/>
+    </linearGradient>
+    <linearGradient id="scarf" x2="1">
+      <stop stop-color="#176044"/>
+      <stop offset=".5" stop-color="#a33b2f"/>
+      <stop offset="1" stop-color="#176044"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#071a16" flood-opacity=".5"/>
+    </filter>
+  </defs>
+  <rect width="600" height="420" fill="url(#stands)"/>
+  <path d="M40 95q260-120 520 0M25 145q275-110 550 0M15 195q285-90 570 0" fill="none" stroke="#d5b967" stroke-opacity=".3" stroke-width="3"/>
+  <g fill="#e8d59b" opacity=".75">
+    <circle cx="92" cy="130" r="7"/><circle cx="143" cy="111" r="6"/><circle cx="195" cy="98" r="7"/>
+    <circle cx="405" cy="101" r="7"/><circle cx="458" cy="115" r="6"/><circle cx="510" cy="135" r="7"/>
+  </g>
+  <g filter="url(#shadow)" transform="rotate(-4 300 255)">
+    <path d="M105 227h390v99H105z" fill="url(#scarf)" stroke="#f0d99c" stroke-width="4"/>
+    <path d="m105 227-28 17v65l28 17m390-99 28 17v65l-28 17" fill="#e6cd91" stroke="#f0d99c" stroke-width="3"/>
+    <path d="M145 249h310M145 304h310" stroke="#e6cd91" stroke-opacity=".6" stroke-width="3"/>
+    <text x="300" y="282" fill="#fff6da" font-family="Georgia,serif" font-size="28" font-weight="bold" letter-spacing="5" text-anchor="middle">AL MAGHRIB</text>
+  </g>
+  <text x="300" y="380" fill="#e8d59b" font-family="Arial,sans-serif" font-size="11" letter-spacing="4" text-anchor="middle">LA VOIX DES TRIBUNES</text>
+</svg>
