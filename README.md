@@ -48,7 +48,7 @@ moroccan-history-website
 Open `index.html` in a modern browser. Most images are stored locally; the Commons photos in the football museum, embedded videos, and official tourism link require an internet connection.
 
 ## Vercel Web Analytics
-This is a plain HTML site, so the Vercel Analytics script is included directly on each page; no npm package or build step is required. Enable Web Analytics for the project in the Vercel dashboard and redeploy to collect page views.
+This is a plain HTML site, so Vercel Analytics is integrated using the CDN script tag approach (`https://cdn.vercel-insights.com/v1/script.js`) on each page. No npm package or build step is required. Enable Web Analytics for the project in the Vercel dashboard and redeploy to collect page views. The site uses the recommended initialization script pattern with `window.va` for optimal performance and compatibility with the latest Vercel Analytics features.
 
 ## Media attribution
 Page footers include attribution and license links for third-party photographs and videos. Keep those credits if the media is reused. The regional city map is a custom illustration.
